@@ -1,0 +1,51 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1776706207983,875,Login API,201,Created,Ecommerce API test plan 1-1,text,true,,823,263,1,1,https://fakestoreapi.com/auth/login,868,0,448
+1776706208860,243,Get Products API,200,OK,Ecommerce API test plan 1-1,text,true,,11316,185,2,2,https://fakestoreapi.com/products,240,0,0
+1776706209103,240,Get Single Product,200,OK,Ecommerce API test plan 1-1,text,true,,1040,187,2,2,https://fakestoreapi.com/products/1,240,0,0
+1776706209344,240,Add To Cart API,201,Created,Ecommerce API test plan 1-1,text,true,,758,329,2,2,https://fakestoreapi.com/carts,240,0,0
+1776706208876,1057,Login API,201,Created,Ecommerce API test plan 1-2,text,true,,827,263,3,3,https://fakestoreapi.com/auth/login,1057,0,43
+1776706209585,353,Delete Cart API,200,OK,Ecommerce API test plan 1-1,text,true,,829,206,3,3,https://fakestoreapi.com/carts/1,353,0,0
+1776706209933,242,Get Products API,200,OK,Ecommerce API test plan 1-2,text,true,,11316,185,3,3,https://fakestoreapi.com/products,241,0,0
+1776706209939,346,Login API,201,Created,Ecommerce API test plan 1-1,text,true,,829,263,3,3,https://fakestoreapi.com/auth/login,346,0,0
+1776706209875,482,Login API,201,Created,Ecommerce API test plan 1-3,text,true,,841,263,3,3,https://fakestoreapi.com/auth/login,481,0,62
+1776706210176,236,Get Single Product,200,OK,Ecommerce API test plan 1-2,text,true,,1038,187,3,3,https://fakestoreapi.com/products/1,236,0,0
+1776706210285,243,Get Products API,200,OK,Ecommerce API test plan 1-1,text,true,,11314,185,3,3,https://fakestoreapi.com/products,242,0,0
+1776706210413,236,Add To Cart API,201,Created,Ecommerce API test plan 1-2,text,true,,764,329,3,3,https://fakestoreapi.com/carts,236,0,0
+1776706210357,311,Get Products API,200,OK,Ecommerce API test plan 1-3,text,true,,11314,185,3,3,https://fakestoreapi.com/products,309,0,0
+1776706210528,237,Get Single Product,200,OK,Ecommerce API test plan 1-1,text,true,,1046,187,3,3,https://fakestoreapi.com/products/1,237,0,0
+1776706210669,309,Get Single Product,200,OK,Ecommerce API test plan 1-3,text,true,,1048,187,4,4,https://fakestoreapi.com/products/1,309,0,0
+1776706210649,343,Delete Cart API,200,OK,Ecommerce API test plan 1-2,text,true,,833,206,4,4,https://fakestoreapi.com/carts/1,343,0,0
+1776706210766,239,Add To Cart API,201,Created,Ecommerce API test plan 1-1,text,true,,768,329,4,4,https://fakestoreapi.com/carts,239,0,0
+1776706210979,310,Add To Cart API,201,Created,Ecommerce API test plan 1-3,text,true,,764,329,4,4,https://fakestoreapi.com/carts,310,0,0
+1776706210992,342,Login API,201,Created,Ecommerce API test plan 1-2,text,true,,829,263,4,4,https://fakestoreapi.com/auth/login,342,0,0
+1776706210875,460,Login API,201,Created,Ecommerce API test plan 1-4,text,true,,827,263,4,4,https://fakestoreapi.com/auth/login,460,0,43
+1776706211006,377,Delete Cart API,200,OK,Ecommerce API test plan 1-1,text,true,,841,206,4,4,https://fakestoreapi.com/carts/1,376,0,0
+1776706211335,238,Get Products API,200,OK,Ecommerce API test plan 1-2,text,true,,11310,185,3,3,https://fakestoreapi.com/products,237,0,0
+1776706211335,310,Get Products API,200,OK,Ecommerce API test plan 1-4,text,true,,11316,185,3,3,https://fakestoreapi.com/products,309,0,0
+1776706211289,415,Delete Cart API,200,OK,Ecommerce API test plan 1-3,text,true,,831,206,3,3,https://fakestoreapi.com/carts/1,415,0,0
+1776706211573,237,Get Single Product,200,OK,Ecommerce API test plan 1-2,text,true,,1038,187,3,3,https://fakestoreapi.com/products/1,237,0,0
+1776706211645,308,Get Single Product,200,OK,Ecommerce API test plan 1-4,text,true,,1038,187,4,4,https://fakestoreapi.com/products/1,308,0,0
+1776706211810,237,Add To Cart API,201,Created,Ecommerce API test plan 1-2,text,true,,764,329,4,4,https://fakestoreapi.com/carts,237,0,0
+1776706211704,416,Login API,201,Created,Ecommerce API test plan 1-3,text,true,,831,263,4,4,https://fakestoreapi.com/auth/login,416,0,0
+1776706211954,308,Add To Cart API,201,Created,Ecommerce API test plan 1-4,text,true,,766,329,4,4,https://fakestoreapi.com/carts,308,0,0
+1776706211874,459,Login API,201,Created,Ecommerce API test plan 1-5,text,true,,829,263,4,4,https://fakestoreapi.com/auth/login,459,0,43
+1776706212047,348,Delete Cart API,200,OK,Ecommerce API test plan 1-2,text,true,,833,206,4,4,https://fakestoreapi.com/carts/1,348,0,0
+1776706212121,309,Get Products API,200,OK,Ecommerce API test plan 1-3,text,true,,11310,185,3,3,https://fakestoreapi.com/products,308,0,0
+1776706212334,310,Get Products API,200,OK,Ecommerce API test plan 1-5,text,true,,11324,185,3,3,https://fakestoreapi.com/products,309,0,0
+1776706212262,414,Delete Cart API,200,OK,Ecommerce API test plan 1-4,text,true,,833,206,3,3,https://fakestoreapi.com/carts/1,414,0,0
+1776706212431,311,Get Single Product,200,OK,Ecommerce API test plan 1-3,text,true,,1036,187,3,3,https://fakestoreapi.com/products/1,311,0,0
+1776706212645,309,Get Single Product,200,OK,Ecommerce API test plan 1-5,text,true,,1042,187,3,3,https://fakestoreapi.com/products/1,308,0,0
+1776706212743,309,Add To Cart API,201,Created,Ecommerce API test plan 1-3,text,true,,760,329,3,3,https://fakestoreapi.com/carts,308,0,0
+1776706212677,415,Login API,201,Created,Ecommerce API test plan 1-4,text,true,,831,263,3,3,https://fakestoreapi.com/auth/login,414,0,0
+1776706212955,308,Add To Cart API,201,Created,Ecommerce API test plan 1-5,text,true,,756,329,3,3,https://fakestoreapi.com/carts,308,0,0
+1776706213052,450,Delete Cart API,200,OK,Ecommerce API test plan 1-3,text,true,,833,206,3,3,https://fakestoreapi.com/carts/1,450,0,0
+1776706213092,411,Get Products API,200,OK,Ecommerce API test plan 1-4,text,true,,11318,185,2,2,https://fakestoreapi.com/products,410,0,0
+1776706213264,415,Delete Cart API,200,OK,Ecommerce API test plan 1-5,text,true,,827,206,2,2,https://fakestoreapi.com/carts/1,415,0,0
+1776706213503,308,Get Single Product,200,OK,Ecommerce API test plan 1-4,text,true,,1042,187,2,2,https://fakestoreapi.com/products/1,308,0,0
+1776706213680,428,Login API,201,Created,Ecommerce API test plan 1-5,text,true,,829,263,2,2,https://fakestoreapi.com/auth/login,428,0,0
+1776706213812,309,Add To Cart API,201,Created,Ecommerce API test plan 1-4,text,true,,760,329,2,2,https://fakestoreapi.com/carts,309,0,0
+1776706214109,325,Get Products API,200,OK,Ecommerce API test plan 1-5,text,true,,11322,185,2,2,https://fakestoreapi.com/products,323,0,0
+1776706214121,414,Delete Cart API,200,OK,Ecommerce API test plan 1-4,text,true,,829,206,2,2,https://fakestoreapi.com/carts/1,414,0,0
+1776706214435,309,Get Single Product,200,OK,Ecommerce API test plan 1-5,text,true,,1034,187,1,1,https://fakestoreapi.com/products/1,309,0,0
+1776706214744,310,Add To Cart API,201,Created,Ecommerce API test plan 1-5,text,true,,760,329,1,1,https://fakestoreapi.com/carts,310,0,0
+1776706215055,415,Delete Cart API,200,OK,Ecommerce API test plan 1-5,text,true,,837,206,1,1,https://fakestoreapi.com/carts/1,415,0,0
